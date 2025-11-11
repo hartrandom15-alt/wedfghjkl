@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id = texto> Arthur Oliveira Silva</h1>
+    <p> Olá! eu sou o Arthur Oliveira Silva, um jovem de 20 anos de idade buscando uma oportunidade no mercado de trabalho! <br>
+atualmente, estou cursando TI no senac santo andré, tenho uma grande afinidade pela ambito tecnológico e tenho facilidade nessa área em questão</p>
+
+    <h2 id = texto> Habilidades </h2>
+    <p>Tenho conhecimentos e experiências no pacote office <br>
+    Redes <br>
+    Banco de dados <br>
+    Desenvolvimento de projetos de site <br>
+    Linguagem de programação <br>
+    - Python <br> </p>
+    <style>
+    h1 { 
+        color : red
+    }
+    h2 { 
+        color : red
+    }
+    body {
+        background-color: rgb(53, 53, 53);
+    }
+    p {
+        color : rgba(85, 1, 1, 0.945);
+    }
+    </style>
+</body>
+<script>
+    function mudar() {
+        if (texto.style.color == "red")
+        texto.style.color = "blue";
+        else
+        texto.style.color = "red";
+    }
+    texto.addEventListener("click", mudar);
+
+</script>
+</html>
