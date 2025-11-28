@@ -1,45 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="imagemport.css">
 </head>
 <body>
-    <h1 id = texto> Arthur Oliveira Silva</h1>
-    <p> Olá! eu sou o Arthur Oliveira Silva, um jovem de 20 anos de idade buscando uma oportunidade no mercado de trabalho! <br>
-atualmente, estou cursando TI no senac santo andré, tenho uma grande afinidade pela ambito tecnológico e tenho facilidade nessa área em questão</p>
 
-    <h2 id = texto> Habilidades </h2>
-    <p>Tenho conhecimentos e experiências no pacote office <br>
-    Redes <br>
-    Banco de dados <br>
-    Desenvolvimento de projetos de site <br>
-    Linguagem de programação <br>
-    - Python <br> </p>
-    <style>
-    h1 { 
-        color : red
-    }
-    h2 { 
-        color : red
-    }
-    body {
-        background-color: rgb(53, 53, 53);
-    }
-    p {
-        color : rgba(85, 1, 1, 0.945);
-    }
-    </style>
+    <div class="container">
+
+        <div id="bonitinho">
+
+            <img src="computador.jpeg" alt="Foto do pc" id="foto-computador" class="foto">
+
+            <div id="textos">
+
+                <h1 id="texto"><u>Arthur Oliveira Silva</u></h1>
+
+                <div class="caixa-texto">
+                    <p>
+                        Olá! eu sou o Arthur Oliveira Silva, um jovem de 20 anos buscando uma oportunidade no mercado de trabalho! <br>
+                        Atualmente, estou cursando TI no Senac Santo André, tenho afinidade pelo âmbito tecnológico e facilidade nessa área.
+                    </p>
+                </div>
+
+                <h2>Habilidades</h2>
+
+                <p>
+                    Pacote Office <br>
+                    Redes <br>
+                    Banco de dados <br>
+                    Desenvolvimento de sites <br>
+                    Linguagem de programação: Python, Portugol, JavaScript
+                </p>
+
+                <a href="aura2.html" target="_blank">Link do Google</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="imagemport.js"></script>
+
 </body>
-<script>
-    function mudar() {
-        if (texto.style.color == "red")
-        texto.style.color = "blue";
-        else
-        texto.style.color = "red";
-    }
-    texto.addEventListener("click", mudar);
-
-</script>
 </html>

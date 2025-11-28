@@ -1,0 +1,19 @@
+body {
+    background-color: black;
+}
+
+img {
+    display: block;
+    margin: 40px auto;
+    width: 600px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 200ms ease, box-shadow 200ms ease, filter 200ms ease;
+    will-change: transform;
+}
+
+img.is-expanded {
+    transform: scale(1.06);
+    box-shadow: 0 16px 44px rgba(14,165,233,15);
+}
